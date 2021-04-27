@@ -5,12 +5,21 @@ https://learning.oreilly.com/attend/architectural-katas/0636920054100/0636920054
 
 # Previous contest solutions (the semifinalist)
 https://github.com/heydragon2020/archkatas
+
 https://github.com/selfdriventeam/kata
+
 https://github.com/icedhacker/architecture-katas
+
 https://github.com/lookfwd/archkata
+
 https://github.com/TheJedis2020/arch_katas_2020
+
 https://github.com/lastlegion/arch-katas
+
 https://github.com/miyagis-forests/farmacy-food-kata
+
 https://github.com/mtykhenko/davinci-kata
+
 https://github.com/ldynia/archcolider
+
 https://github.com/hananoyama/architectural_kata
