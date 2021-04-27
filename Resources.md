@@ -1,9 +1,12 @@
 # Current Problem
+
 [Homepage]
-https://learning.oreilly.com/attend/architectural-katas/0636920054100/0636920054099/
+(https://learning.oreilly.com/attend/architectural-katas/0636920054100/0636920054099/)
+
 [Oreilly Powerpoint](https://on24static.akamaized.net/event/30/53/15/6/rt/1/documents/resourceList1618930673055/2021architecturekatasep1202104211618930672204.pdf)
 
 # Previous contest solutions (the semifinalist)
+
 https://github.com/heydragon2020/archkatas
 
 https://github.com/selfdriventeam/kata
